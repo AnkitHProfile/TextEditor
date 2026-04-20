@@ -1,5 +1,7 @@
 # 📝 Text Editor – Enhancing the Editing Experience
 
+THIS IS A TEST MESSAGE
+
 This project is a **feature-rich text editor** built using Python’s **Tkinter GUI toolkit**, designed to offer a smooth, intuitive, and productive editing environment. It supports essential file operations, advanced text interaction, keyboard shortcuts, and live status updates — making it perfect for quick note-taking, code editing, or writing tasks.
 
 ---
